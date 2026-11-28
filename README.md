@@ -13,4 +13,4 @@
 
 ### Схема, выполненная на уровне регистровых передач (RTL-scheme):
 
-- [scheme: m68k-harv[-microcode]] (./scheme/)
+- [scheme: m68k-harv(-microcode)] (./scheme/)
