@@ -9,7 +9,8 @@
 - [risc-iv: reverse_string_pstr](./risc-iv/)
 - [m68k: infix_to_rpn](./m68k/)
 - [vliw-iv: complex_multiply](./vliw-iv/)
+- [wasm32: bracket_validator](./wasm/)
 
 ### Схема, выполненная на уровне регистровых передач (RTL-scheme):
 
-- [scheme] (./scheme/)
+- [scheme: m68k-harv[-microcode]] (./scheme/)
