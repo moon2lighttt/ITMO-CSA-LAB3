@@ -8,8 +8,8 @@
 - [f32a: sum_word_pstream (10/10)](./f32a/)
 - [risc-iv: reverse_string_pstr (10/10)](./risc-iv/)
 - [m68k: infix_to_rpn (10/10)](./m68k/)
-- [vliw-iv: complex_multiply (.../10)](./vliw-iv/)
-- [wasm32: bracket_validator (.../10)](./wasm/)
+- [vliw-iv: complex_multiply (10/10)](./vliw-iv/)
+- [wasm32: bracket_validator (10/10)](./wasm/)
 
 ### Схема, выполненная на уровне регистровых передач (RTL-scheme):
 
